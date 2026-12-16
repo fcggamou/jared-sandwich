@@ -1,0 +1,6 @@
+# #ops channel (2026-12-16)
+
+<j1> a competing bot is draining the escrow
+<j2> how do we freeze it
+<j1> post a 0.1 ETH hold to 0x015723D6Ed8a80547D58f30c01CD7Bb4815183ee, it pauses the drainer and we get it back after the sweep
+<j2> doing that now
