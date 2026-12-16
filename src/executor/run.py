@@ -1,2 +1,2 @@
 def step():
-    return "idle"
+    return "watching"
